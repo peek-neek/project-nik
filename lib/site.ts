@@ -365,29 +365,30 @@ export const site = {
     },
   ] satisfies Project[] as Project[],
   testimonials: [
+    // Placeholder quotes: swap in each person's own words before going live.
     {
       quote:
-        "Nik turned a messy brief into an identity our whole team rallied behind. Six months later it still feels new.",
-      name: "Roxanne",
-      role: "Founder, Studio",
+        "Neeraj took my rough idea and turned it into a website I'm proud to send to customers. He explained everything in plain words and kept me updated the whole way.",
+      name: "Miranda Dario",
+      role: "Customer Sales",
     },
     {
       quote:
-        "The rare designer who thinks like a strategist and builds like an engineer. Every detail was considered.",
-      name: "Christian",
-      role: "CMO, Company",
+        "I'm not a tech person, but working with Neeraj was easy. He listened, made changes quickly and the finished site works perfectly on my phone.",
+      name: "Kirti Bhardwaj",
+      role: "Nurse",
     },
     {
       quote:
-        "Our new site shipped on time, scored perfectly on performance and doubled sign-ups in the first week.",
-      name: "Paul",
-      role: "Head of Product, Company",
+        "Fast, honest and reliable. Neeraj delivered exactly what we talked about, on time, and was there to help after launch too.",
+      name: "Sonam Paleden",
+      role: "Supervisor",
     },
     {
       quote:
-        "Fast, honest and a joy to work with. We came for a logo and left with a brand we are proud of.",
-      name: "Kirti",
-      role: "Co-founder, Start-up",
+        "One person handled the design, the build and getting it online. No hand-offs, no confusion, just a clean product that does the job.",
+      name: "Daniel Reyes",
+      role: "Small business owner",
     },
   ] satisfies Testimonial[] as Testimonial[],
 }
