@@ -241,3 +241,21 @@ html.lenis body {
 .lenis.lenis-smooth iframe {
   pointer-events: none;
 }
+
+/* Hide scrollbars site-wide; scrolling still works by wheel, touch and keys.
+   Unlayered so nothing can override it. Safari needs the zero-size
+   ::-webkit-scrollbar rule for the page scrollbar, not just display: none. */
+html,
+body,
+* {
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+  background: transparent;
+}
