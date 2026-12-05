@@ -99,10 +99,10 @@ export const site = {
     "I build *apps and websites* from start to finish. Design, development and deployment, *all in one place.*",
   bio: [
     "Bring me an idea and I'll turn it into a real product. I plan it, design it, build it, put it online and keep it running.",
-    "I've built and launched my own products, CarrelAI and Kardably, so I know what it takes to ship.",
+    "I've built and launched my own products, CarrelAI, Kardably and Areaview, so I know what it takes to ship.",
   ],
   stats: [
-    { value: 2, suffix: "", label: "SaaS products launched", icon: "deploy" },
+    { value: 3, suffix: "", label: "SaaS products launched", icon: "deploy" },
     { value: 1, suffix: "", label: "Person, idea to launch", icon: "user" },
     {
       value: 100,
@@ -127,7 +127,7 @@ export const site = {
     bioHeading: "One person, *start to finish.*",
     bio: [
       "You work with one person for the whole thing. I plan it, design it, build it and put it online. No hand-offs, *nothing lost along the way.*",
-      "I've launched my own products, CarrelAI and Kardably, so I know what it takes to ship something real and keep it running.",
+      "I've launched my own products, CarrelAI, Kardably and Areaview, so I know what it takes to ship something real and keep it running.",
     ],
     servicesHeading: "Everything your product needs, *in one place.*",
     builtWithHeading: "The tools behind *everything I ship.*",
@@ -272,6 +272,7 @@ export const site = {
   projects: [
     {
       slug: "carrelai",
+      image: "/projects/carrelai-light.webp",
       kind: "saas",
       title: "CarrelAI",
       category: "AI SaaS",
@@ -295,6 +296,7 @@ export const site = {
     },
     {
       slug: "kardably",
+      image: "/projects/kardably.webp",
       kind: "saas",
       title: "Kardably",
       category: "AI SaaS",
@@ -317,7 +319,23 @@ export const site = {
       motif: "orb",
     },
     {
+      slug: "areaview",
+      image: "/projects/areaview.webp",
+      kind: "saas",
+      title: "Areaview",
+      category: "AI SaaS",
+      year: "2026",
+      metric: "13",
+      metricLabel: "Sections in every property report",
+      summary:
+        "AI property reports for Canadian real estate agents. Type an address and get amenities, commutes, schools and safety, a sell, rent and buy score, ready-made listing copy and social posts, a map video and a branded PDF to share.",
+      href: "https://areaview.co",
+      stack: ["Next.js", "Vercel"],
+      motif: "rings",
+    },
+    {
       slug: "saramoz-homes",
+      image: "/projects/saramoz-homes.webp",
       kind: "client",
       title: "Saramoz Homes",
       category: "Website",
@@ -329,6 +347,21 @@ export const site = {
       href: "https://saramozafari.vercel.app",
       motif: "arch",
       stack: ["Next.js", "shadcn/ui", "Vercel"],
+    },
+    {
+      slug: "brian-macisaac",
+      image: "/projects/brian-macisaac.webp",
+      kind: "client",
+      title: "Brian Macisaac",
+      category: "Website",
+      year: "2026",
+      metric: "5",
+      metricLabel: "Steps from first call to closing",
+      summary:
+        "A personal real estate site for Brian Macisaac, a Brampton Realtor. Featured listings, neighbourhood guides, services for buyers, sellers and investors, client reviews and market insights, all leading to a call or a message.",
+      href: "https://brianmacisaac.vercel.app",
+      motif: "bars",
+      stack: ["Next.js", "Vercel"],
     },
   ] satisfies Project[] as Project[],
   testimonials: [

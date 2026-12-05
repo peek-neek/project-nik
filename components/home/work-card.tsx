@@ -82,13 +82,20 @@ const WorkCard = ({ project, index }: { project: Project; index: number }) => {
           className="relative aspect-20/19 overflow-hidden rounded-2xl bg-tint"
           style={{ rotateX, rotateY }}
         >
+          {/* Cover is inset by the frame width so the frame never hides its edges. */}
           <motion.div
-            className="absolute inset-0"
+            className="absolute inset-2 md:inset-2.5"
             variants={cover}
             transition={{ duration: 1, ease: easeOutExpo }}
           >
             <ProjectCover project={project} className="absolute inset-0" />
           </motion.div>
+
+          {/* Tinted frame drawn on top of the cover, not as a clipping wrapper:
+              Safari drops clipped, rounded children inside the 3D tilt. */}
+          <div className="pointer-events-none absolute inset-0 rounded-[inherit] border-8 border-tint md:border-10" />
+          <div className="pointer-events-none absolute inset-2 rounded-lg ring-1 ring-line md:inset-2.5 md:rounded-md" />
+          <div className="pointer-events-none absolute inset-0 rounded-[inherit] ring-1 ring-line ring-inset" />
 
           <motion.div
             className="absolute inset-0 flex flex-col justify-between bg-tint p-6 text-ink md:p-7"
